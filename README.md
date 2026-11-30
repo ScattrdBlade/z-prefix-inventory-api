@@ -2,8 +2,11 @@
 
 Express + PostgreSQL API for the Inventory Manager app.
 
-- Deployed API: _add link_
-- Front end repo: _add link_
+- Deployed API: https://z-prefix-inventory-server.onrender.com
+- Live site: https://z-prefix-inventory.onrender.com
+- Front end repo: https://github.com/ScattrdBlade/z-prefix-inventory-client
+
+The API is on a free host, so the first request can take about a minute while it wakes up.
 
 ## Setup
 
